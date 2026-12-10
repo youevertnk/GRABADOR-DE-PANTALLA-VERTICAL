@@ -25,3 +25,6 @@ python grabador_vertical_app.py
 * **F5:** Fijar o soltar la cámara (modo cámara quieta vs. seguimiento).
 * **F8:** Volver al zoom inicial.
 * **F9:** Detener la grabación (o usa el botón *Detener* del panel).
+---
+## 👨‍💻 Autor
+Desarrollado por **Eber Cristobal Mena**
