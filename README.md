@@ -17,6 +17,7 @@ Descarga el archivo `grabador_vertical_app.py` y ejecútalo desde la consola:
 ```bash
 python grabador_vertical_app.py
 ```
+<img width="1118" height="854" alt="image" src="https://github.com/user-attachments/assets/71c27a83-5214-48fd-870c-afa8f634ea89" />
 
 ## ⌨️ Controles y Atajos durante la grabación
 * **Alt + Rueda del mouse:** Zoom en vivo (la rueda sola sigue haciendo scroll normal).
